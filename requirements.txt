@@ -1,0 +1,4 @@
+weaviate-client>=3.26,<4
+ollama>=0.4,<1
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
